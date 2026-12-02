@@ -14,6 +14,7 @@ Select the modpack name to whatever you want, then select the version to be 1.21
 Turn off the Optifine setting and the skins system TLauncher.org
 Keep TLauncher open.
 Open a file manager like WFM, or Explorer.
+In *Minecraft Directory*/versions/*Your Modpack Name*, delete everything. 
 
 Go to the folder where you decompressed the archive.
 Do the actions shown below:
@@ -25,4 +26,4 @@ Ctrl+V
 Go back to TLauncher.
 Click **Enter The Game**.
 
-Now, just connect to 
+Now, just connect to a server or the Official Server [woody-moroccan.tun.ply.gg] and login.
